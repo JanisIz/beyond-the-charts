@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b0d">
+  <meta name="description" content="Beyond the Charts explores the mindset behind the markets — trading psychology, process and disciplined decision-making.">
+  <title>Beyond the Charts — Trade beyond the noise</title>
+  <style>
+    :root{--bg:#090b0d;--panel:#111519;--panel2:#151b20;--text:#f1f0eb;--muted:#9ba3a7;--line:rgba(220,228,226,.13);--silver:#c5ccca;--accent:#b9a77d;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:650}.muted{color:var(--muted)}
+    header{height:82px;display:flex;align-items:center;border-bottom:1px solid var(--line);position:relative;z-index:2;background:rgba(9,11,13,.88)}.nav{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:12px;align-items:center;font-size:13px;font-weight:700;letter-spacing:.17em}.mark{width:34px;height:34px;border:1px solid rgba(197,204,202,.55);border-radius:50%;display:grid;place-items:center;color:var(--silver);font-family:Georgia,serif;font-size:20px}.brand small{display:block;color:var(--muted);font-size:8px;letter-spacing:.28em;margin-top:2px}.links{display:flex;gap:32px;align-items:center;font-size:12px;color:#c0c6c5}.links a:hover{color:#fff}.nav-cta,.button{border:1px solid rgba(197,204,202,.55);padding:12px 17px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;transition:.2s}.nav-cta:hover,.button:hover{background:var(--text);color:var(--bg)}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:50px;padding:90px 0 100px;position:relative}.hero:before{content:"";position:absolute;width:570px;height:570px;right:2%;top:8%;background:radial-gradient(circle,rgba(185,167,125,.09),transparent 68%);pointer-events:none}.hero-copy{position:relative;z-index:1}.hero h1{font-size:clamp(48px,6.6vw,86px);line-height:.99;letter-spacing:-.065em;font-weight:520;margin:24px 0 26px;max-width:680px}.hero h1 span{color:#aeb8b6}.hero-copy>p{max-width:480px;color:#aab2b2;font-size:16px;line-height:1.8;margin:0 0 34px}.actions{display:flex;align-items:center;gap:25px}.text-link{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#c4cbc9}.text-link:after{content:" ↗";color:var(--accent)}.hero-art{position:relative;min-height:410px;display:grid;place-items:center}.orb{width:min(390px,85%);aspect-ratio:1;border:1px solid rgba(197,204,202,.22);border-radius:50%;position:relative;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,rgba(190,199,196,.08),transparent 58%)}.orb:before,.orb:after{content:"";position:absolute;border:1px solid rgba(197,204,202,.14);border-radius:50%;inset:10%}.orb:after{inset:22%;border-color:rgba(185,167,125,.22)}.core{width:115px;height:115px;border:1px solid rgba(197,204,202,.5);border-radius:50%;display:grid;place-items:center;color:var(--silver);font-family:Georgia,serif;font-size:65px;box-shadow:0 0 75px rgba(185,167,125,.1)}.node{position:absolute;width:7px;height:7px;border-radius:50%;background:#c9c4b5;box-shadow:0 0 16px #b9a77d}.n1{top:14%;left:49%}.n2{right:12%;top:48%}.n3{bottom:15%;left:29%}.n4{left:13%;top:37%}.art-caption{position:absolute;bottom:15px;right:4%;font-size:9px;letter-spacing:.22em;color:#697275;text-transform:uppercase}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:19px 0;color:#8f9999;font-size:10px;letter-spacing:.22em;text-transform:uppercase}.ticker .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    section{padding:115px 0}.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:48px}.section-head h2{font-size:clamp(34px,4vw,53px);letter-spacing:-.05em;line-height:1.06;font-weight:500;margin:13px 0 0;max-width:570px}.section-head p{max-width:360px;color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,#141a1e,#0e1215);border:1px solid var(--line);padding:30px;min-height:265px;position:relative}.card .num{font-size:10px;letter-spacing:.18em;color:var(--accent)}.card h3{font-size:21px;font-weight:500;letter-spacing:-.03em;margin:48px 0 12px}.card p{font-size:13px;color:var(--muted);line-height:1.8;margin:0;max-width:300px}
+    .statement{background:#101518;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.statement-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px;align-items:start}.statement h2{font-size:clamp(34px,4.7vw,60px);letter-spacing:-.055em;line-height:1.08;font-weight:450;margin:0}.statement h2 em{font-family:Georgia,serif;color:#b9a77d;font-weight:400}.statement-copy{padding-top:10px}.statement-copy p{color:#aab3b2;font-size:15px;line-height:1.9;margin:0 0 20px;max-width:570px}
+    .community{display:grid;grid-template-columns:1fr .8fr;gap:60px;align-items:center}.community h2{font-size:clamp(38px,4.8vw,60px);letter-spacing:-.055em;line-height:1.05;font-weight:500;margin:15px 0 22px}.community p{max-width:500px;color:var(--muted);font-size:14px;line-height:1.9}.community-panel{border:1px solid var(--line);padding:34px;background:linear-gradient(150deg,#171d20,#0d1114)}.community-panel .line{height:1px;background:var(--line);margin:22px 0}.community-panel strong{font-size:13px;font-weight:500}.community-panel span{font-size:11px;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:32px 0 38px}.foot{display:flex;justify-content:space-between;gap:24px;align-items:center}.foot p{font-size:10px;color:#778183;letter-spacing:.06em}.foot-links{display:flex;gap:22px;font-size:10px;color:#9da6a5}
+    @media(max-width:800px){.links{gap:15px}.hero{grid-template-columns:1fr;padding:75px 0 65px;gap:25px}.hero-art{min-height:320px}.orb{width:300px}.section-head,.statement-grid,.community{grid-template-columns:1fr;display:grid;gap:24px}.cards{grid-template-columns:1fr}.card{min-height:220px}.card h3{margin-top:32px}section{padding:82px 0}.statement-grid{gap:25px}}
+    @media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 34px))}header{height:70px}.links a:not(.nav-cta){display:none}.nav-cta{padding:10px 12px}.hero h1{font-size:54px}.hero-copy>p{font-size:14px}.actions{gap:16px;flex-wrap:wrap}.ticker .wrap{justify-content:flex-start;gap:13px 24px}.foot{align-items:flex-start;flex-direction:column}.foot-links{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="Beyond the Charts home"><span class="mark">B</span><span>BEYOND THE CHARTS<small>THE MIND BEHIND THE MARKET</small></span></a>
+      <nav class="links" aria-label="Main navigation">
+        <a href="#approach">Approach</a><a href="#psychology">Psychology</a><a href="#community">Community</a><a class="nav-cta" href="#contact">Get in touch ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <div class="eyebrow">A different perspective on trading</div>
+        <h1>Trade beyond<br>the <span>charts.</span></h1>
+        <p>The market is only part of the equation. The way you think, prepare and respond under pressure shapes the decisions you make.</p>
+        <div class="actions"><a class="button" href="#approach">Explore our approach</a><a class="text-link" href="#psychology">The human side of trading</a></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract orbital network representing connected thinking">
+        <div class="orb"><span class="node n1"></span><span class="node n2"></span><span class="node n3"></span><span class="node n4"></span><div class="core">B</div></div>
+        <div class="art-caption">Mindset · Process · Perspective</div>
+      </div>
+    </div>
+    <div class="ticker"><div class="wrap"><span>01 — Process over prediction</span><span>02 — Awareness over impulse</span><span>03 — Consistency over noise</span></div></div>
+    <section id="approach">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">The approach</div><h2>Better decisions begin before the trade.</h2></div><p>We look beyond entries and exits to the habits, thought patterns and emotional responses that influence a trader's process.</p></div>
+        <div class="cards">
+          <article class="card"><div class="num">01 / MARKET</div><h3>Understand the context</h3><p>Build a structured view of the market, define your scenarios and know what would invalidate your idea.</p></article>
+          <article class="card"><div class="num">02 / PROCESS</div><h3>Respect the process</h3><p>Use clear rules, deliberate preparation and honest review to make decisions with intention.</p></article>
+          <article class="card"><div class="num">03 / MINDSET</div><h3>Study the response</h3><p>Recognise emotional patterns, understand your reactions and create space between impulse and action.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="statement" id="psychology">
+      <div class="wrap statement-grid">
+        <div class="eyebrow">Beyond performance</div>
+        <div><h2>The chart shows the market.<br><em>Your behaviour</em> shows you.</h2><div class="statement-copy"><p>Fear, hesitation, overconfidence and the urge to make it back can quietly shape a trading day. Learning to recognise these patterns is part of developing a more intentional relationship with the markets.</p><p>Trading psychology is not about eliminating emotion. It is about becoming aware of its influence on your decisions.</p></div></div>
+      </div>
+    </section>
+    <section id="community">
+      <div class="wrap community">
+        <div><div class="eyebrow">Learn together</div><h2>A space for traders who value the process.</h2><p>Beyond the Charts is being built as a place to explore market ideas, trading psychology and the lessons that come from reviewing real decisions — not chasing shortcuts or promises.</p><a class="button" href="#contact">Join the conversation</a></div>
+        <div class="community-panel"><div class="eyebrow">Inside the community</div><div class="line"></div><div><strong>Market perspective</strong><br><span>Ideas, context and structured observation.</span></div><div class="line"></div><div><strong>Trading psychology</strong><br><span>Emotional awareness and decision-making.</span></div><div class="line"></div><div><strong>Process & reflection</strong><br><span>Review, discipline and continuous learning.</span></div></div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Start a conversation</div><h2>Go beyond what you see on the chart.</h2></div><p>Interested in the project or want to learn more? Get in touch and follow the next stage of Beyond the Charts.</p></div>
+        <a class="button" href="mailto:hello@beyondthecharts.com?subject=Beyond%20the%20Charts">Contact us ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><p>© <span id="year"></span> BEYOND THE CHARTS. ALL RIGHTS RESERVED.</p><div class="foot-links"><a href="#approach">Approach</a><a href="#psychology">Psychology</a><a href="#contact">Contact</a></div><p>Trading involves risk. Nothing on this website is financial advice.</p></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
